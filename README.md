@@ -1,7 +1,5 @@
 ## Olá, bem-vindo(a) ao meu GitHub! 👋
 
-<img align="right" width="380" src="./assets/laptop.svg" alt="Ilustração de um laptop com código e uma xícara de café" />
-
 Me chamo **Augusto Sousa**, sou desenvolvedor **Full Stack** e moro em **Belém, Pará**. Gosto de unir estética e performance: do front-end ao back-end, desenvolvo soluções integradas que transformam ideias em experiências completas, com foco especial em interfaces elegantes, intuitivas e em aplicações **web e mobile**.
 
 Nas horas vagas, gosto de explorar sistemas automotivos (OBD2, CAN bus e telemetria de motores).
