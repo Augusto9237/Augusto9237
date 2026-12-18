@@ -60,16 +60,3 @@ Quer entrar em contato comigo? Segue as minhas redes sociais: 👇
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
 
 ---
-
-## Projetos em destaque:
-
-| Projeto | Descrição | Links |
-| :-- | :-- | :-- |
-| **Use Mana** | E-commerce em produção, com catálogo de variantes e estoque, checkout com Mercado Pago, painel administrativo e PDV. | [Demo](https://use-mana-ecommerce.vercel.app) · [Código](https://github.com/Augusto9237/use-mana-ecommerce) |
-| **DG Redação** | Plataforma de mentoria e correção de redações pelas competências do ENEM, com dashboards, agendamentos e área de membros. | [Demo](https://dg-redacao.vercel.app) · [Código](https://github.com/Augusto9237/dg-notas) |
-| **OrçaFácil** | SaaS de gestão comercial para clientes, orçamentos e ordens de serviço. | [Código](https://github.com/Augusto9237/orcafacil) |
-| **Auto Tech** | E-commerce de acessórios e eletrônicos automotivos, com cálculo de frete e painel administrativo. | [Demo](https://auto-tech-store.vercel.app) · [Código](https://github.com/Augusto9237/auto-tech-store) |
-| **Amazon Food** | Gestão de restaurantes: pedidos, mesas, PDV e painel de cozinha (KDS). | [Código](https://github.com/Augusto9237/amazon-food) |
-| **gam3r.store** | E-commerce gamer em monorepo, com web, mobile e backend compartilhando regras de negócio. | [Código](https://github.com/Augusto9237/gam3r.store) |
-
-Veja todos os projetos no meu [portfólio](https://augusto-sousa.vercel.app/#projects) ou nos [repositórios](https://github.com/Augusto9237?tab=repositories).
