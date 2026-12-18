@@ -2,8 +2,6 @@
 
 Me chamo **Augusto Sousa**, sou desenvolvedor **Full Stack** e moro em **Belém, Pará**. Gosto de unir estética e performance: do front-end ao back-end, desenvolvo soluções integradas que transformam ideias em experiências completas, com foco especial em interfaces elegantes, intuitivas e em aplicações **web e mobile**.
 
-Nas horas vagas, gosto de explorar sistemas automotivos (OBD2, CAN bus e telemetria de motores).
-
 Sou **Graduado em Sistemas de Informação** pela UNINASSAU (2021) e estou sempre em busca de novos desafios que unam **design e funcionalidade**.
 
 Quer entrar em contato comigo? Segue as minhas redes sociais: 👇
